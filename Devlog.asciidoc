@@ -5,3 +5,8 @@ the thing I have now looks similar to minigin (the engine we were supposed to st
 
 ![image of the game](https://i.gyazo.com/a0f3e542daa9309885f90de32781f101.png)
 
+
+# ********** April 4 2020 **********
+Fully functional component system
+scene is now using components
+![image of the game](https://i.gyazo.com/c80515d5a3aa83fd9261f47dcd17833c.png)
