@@ -4,7 +4,7 @@
 * Started with mainScene
 * Binary reader added
 * level can be loaded from leveldata.dat from amiga version
-![Image of current game](https://gyazo.com/25a79d2472307b82185f91f83ee50889)
+![Image of current game](https://gyazo.com/25a79d2472307b82185f91f83ee50889.png)
 
 # ********** April 4 2020 **********
 Fully functional component system
