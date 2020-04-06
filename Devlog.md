@@ -1,3 +1,9 @@
+# ********** April 6 2020 **********
+* Added inputhandler that checks both keyboard and controller (presss, down, released)
+* Added animation class (needs texturecomp) plays a single animation looping
+* Added animator class (needs texturecomp) hase different animation and plays
+  a single ani looping until changed via public func
+
 # ********** April 5 2020 **********
 * Added Contentmanager that loads the images and fonts and prevents duplicates
 * font and texture class are wrappers for SDXL and are used in game logic
