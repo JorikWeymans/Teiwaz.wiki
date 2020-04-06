@@ -3,6 +3,8 @@
 * Added animation class (needs texturecomp) plays a single animation looping
 * Added animator class (needs texturecomp) hase different animation and plays
   a single ani looping until changed via public func
+* Added exception class throw exception with message + file + function + line
+
 
 # ********** April 5 2020 **********
 * Added Contentmanager that loads the images and fonts and prevents duplicates
